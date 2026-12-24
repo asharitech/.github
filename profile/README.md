@@ -1,6 +1,8 @@
 # Ashari Tech
 
-Software custom, sistem kasir, integrasi, otomasi dan AI untuk bisnis. Ada sistem siap pakai, atau kami buatkan sesuai cara kerja Anda.
+Website, sistem kasir, otomasi, dan AI untuk bisnis di Indonesia. Kalau produk siap pakai kami sudah cukup, itu yang kami pasang. Kalau belum, kami buatkan.
+
+Websites, point of sale, automation and AI for businesses in Indonesia, since 2020.
 
 - **[Kerjanta](https://kerjanta.com)**: asisten AI di WhatsApp untuk tim dan pemilik usaha. Ikut di grup kerja, mencatat nota dan laporan staf, mengejar yang telat dan mengirim rekap harian.
 - **[Aluranta](https://aluranta.com)**: aplikasi kasir gratis untuk toko, usaha jasa dan usaha makanan, dengan QRIS langsung aktif.
